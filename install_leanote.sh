@@ -16,7 +16,7 @@ mkdir -p "$LEANOTE_DIR/mongo_data" "$LEANOTE_DIR/leanote/mongodb_backup" "$LEANO
 cd "$LEANOTE_DIR"
 
 echo "=== 下载 Leanote 初始数据 ==="
-wget -O leanote_install_data.tar.gz https://github.com/leanote/leanote/raw/master/mongodb_backup/leanote_install_data.tar.gz
+wget -O leanote_install_data.tar.gz http://sourceforge.net/projects/leanote-bin/files/2.6.1/leanote-linux-amd64-v2.6.1.bin.tar.gz/download
 tar -zxvf leanote_install_data.tar.gz -C "$LEANOTE_DIR/leanote/mongodb_backup"
 
 echo "=== 生成 docker-compose.yml ==="
